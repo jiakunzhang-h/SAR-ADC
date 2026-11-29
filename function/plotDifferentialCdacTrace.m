@@ -87,6 +87,8 @@ function traceObj = plotDifferentialCdacTrace( p, randomTrace, switchingMode )
       title( 'Merged-Capacitor Switching Algorithm SAR ADC Conversion' );
     case "inverted-merged-capacitor"
       title( 'Inverted Merged-Capacitor Switching Algorithm SAR ADC Conversion' );
+    case "split-monotonic"
+      title( 'Split-Monotonic Switching Algorithm SAR ADC Conversion' );
     otherwise
       error( 'Invalid switching mode: %s', char( switchingMode ) );
   end

@@ -4,9 +4,9 @@ function energyObj = plotDifferentialAdcSwitchingEnergySimulationResult( p, swit
 
   energyObj = figure;
   numMarkers = 50;
-  lineColor = {'b', 'r', 'g', 'c', 'm', 'm'};
-  lineStyle = {'-o', '-x', '-^', '-s', '-d', '-v'};
-  legendText = {'Conventional', 'Split Capacitor', 'Energy Saving', 'Monotonic', 'Merged Capacitor', 'Inverted Merged Capacitor'};
+  lineColor = {'b', 'r', 'g', 'c', 'm', 'm', 'k'};
+  lineStyle = {'-o', '-x', '-^', '-s', '-d', '-v', '-o'};
+  legendText = {'Conventional', 'Split Capacitor', 'Energy Saving', 'Monotonic', 'Merged Capacitor', 'Inverted Merged Capacitor', 'Split Monotonic'};
 
   %% plot different architectures
 

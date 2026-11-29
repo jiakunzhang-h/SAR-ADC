@@ -98,9 +98,14 @@ Figure 5-3 / 5-6 / 5-8 / 5-10 / 5-12
 
 ![Top-plate waveform of split capacitor switching scheme](drawing/switching-algorithm-figures/split-capacitor-switching-algorithm-cdac-conversion.png)
 
-
 Figure 5-14
 
 ![Comparing energy consumption of different switching algorithms - Formula](drawing/switching-algorithm-figures/switching-energy-versus-resolution-comparison-by-formula.png)
 
 ![Comparing energy consumption of different switching algorithms - Simulation](drawing/switching-algorithm-figures/switching-energy-versus-resolution-comparison.png)
+
+### 9.A 10-bit 50-MS/s SAR ADC with techniques for relaxing the requirement on driving capability of reference voltage buffers
+
+Figure 4
+
+![split-monotonic switching algorithms Simulation](drawing/switching-algorithm-figures/10bit-switching-energy-versus-output-code-comparison.png)

@@ -1,4 +1,4 @@
-function capArray = genMonotonicCbwCdac( p )
+function capArray = genDifferentialMonotonicCbwCdac( p )
 
   %% generate weight CDAC
 
