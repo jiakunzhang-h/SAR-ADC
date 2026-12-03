@@ -104,8 +104,42 @@ Figure 5-14
 
 ![Comparing energy consumption of different switching algorithms - Simulation](drawing/switching-algorithm-figures/switching-energy-versus-resolution-comparison.png)
 
-### 9.A 10-bit 50-MS/s SAR ADC with techniques for relaxing the requirement on driving capability of reference voltage buffers
+### 9.a-8-bit-500-ksps-low-power-sar-adcfor-bio-medical-applications
+
+Figure 3
+
+![conventional-and-energy-saving-switching algorithms Simulation](drawing/switching-algorithm-figures/switching-energy-versus-resolution-comparison.png)
 
 Figure 4
 
-![split-monotonic switching algorithms Simulation](drawing/switching-algorithm-figures/10bit-switching-energy-versus-output-code-comparison.png)
+![conventional-and-energy-saving-switching algorithms Simulation](drawing/switching-algorithm-figures/8bit-conventional-and-energy-saving-switching-energy-versus-output-code-comparison.png)
+
+### 10. A 0.92mW 10-Bit 50-MS/s SAR ADC in 0.13µm CMOS Process
+
+Figure 3
+
+![four-kinds-of-schemes-switching algorithms Simulation](drawing/switching-algorithm-figures/10bit-four-kinds-of-switching-schemes-switching-energy-versus-output-code-comparison.png)
+
+### 11.A 10-bit 100-MS/s Reference-Free SAR ADC in 90 nm CMOS
+
+Figure 5
+
+![three-kinds-of-schemes-switching algorithms Simulation](drawing/switching-algorithm-figures/10bit-three-kinds-of-switching-schemes-switching-energy-versus-output-code-comparison.png)
+
+### 12.merged-capacitor-switching-based-sar-adc-with-highest-switching-energy-efficiency
+
+Figure 3
+
+![five-kinds-of-schemes-switching algorithms Simulation](drawing/switching-algorithm-figures/10bit-five-kinds-of-switching-energy-versus-output-code-comparison.png)
+
+### 13.A 10-bit 50-MS/s SAR ADC with techniques for relaxing the requirement on driving capability of reference voltage buffers
+
+Figure 4
+
+![split-monotonic switching algorithms Simulation](drawing/switching-algorithm-figures/10bit-switching-energy-versus-output-code-comparison-with-SMM.png)
+
+### 14.An Energy-Efficient Charge Recycling Approach for a SAR Converter With Capacitive DAC
+
+Figure 9
+
+![different charge recycling schemes' energy versus output code ](drawing/switching-algorithm-figures/10bit-charge-recycling-switching-energy-versus-output-code-comparison.png)
